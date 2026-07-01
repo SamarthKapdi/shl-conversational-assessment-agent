@@ -1,0 +1,85 @@
+﻿{
+    "messages":  [
+                     {
+                         "role":  "user",
+                         "content":  "Hiring graduate financial analysts â€” final-year students, no work experience. We need numerical reasoning and a finance knowledge test."
+                     },
+                     {
+                         "role":  "assistant",
+                         "content":  "For graduate-level financial analysts:\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SHL Verify Interactive â€“ Numerical Reasoning | A,S | Ability \u0026 Aptitude, Simulations | 20 minutes | French, German, Italian, Dutch _(+30 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/\u003e |\n| 2 | Financial Accounting (New) | K | Knowledge \u0026 Skills | 9 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/financial-accounting-new/\u003e |\n| 3 | Basic Statistics (New) | K | Knowledge \u0026 Skills | 10 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/basic-statistics-new/\u003e |\n| 4 | Occupational Personality Questionnaire OPQ32r | P | Personality \u0026 Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\u003e |\n\n_`end_of_conversation`: **false**_"
+                     },
+                     {
+                         "role":  "user",
+                         "content":  "Good. Can you also add a situational judgement element â€” work-context decision making for graduates?"
+                     },
+                     {
+                         "role":  "assistant",
+                         "content":  "Added Graduate Scenarios â€” SHL\u0027s situational judgement test designed specifically for graduate-level candidates. The previous three items are unchanged:\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SHL Verify Interactive â€“ Numerical Reasoning | A,S | Ability \u0026 Aptitude, Simulations | 20 minutes | French, German, Italian, Dutch _(+30 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/\u003e |\n| 2 | Financial Accounting (New) | K | Knowledge \u0026 Skills | 9 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/financial-accounting-new/\u003e |\n| 3 | Basic Statistics (New) | K | Knowledge \u0026 Skills | 10 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/basic-statistics-new/\u003e |\n| 4 | Graduate Scenarios | B | Biodata \u0026 Situational Judgment | Untimed | English International | \u003chttps://www.shl.com/products/product-catalog/view/graduate-scenarios/\u003e |\n| 5 | Occupational Personality Questionnaire OPQ32r | P | Personality \u0026 Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\u003e |\n\n_`end_of_conversation`: **false**_"
+                     },
+                     {
+                         "role":  "user",
+                         "content":  "That covers it. Numerical + Graduate Scenarios as first filter, domain tests for shortlisted candidates."
+                     },
+                     {
+                         "role":  "assistant",
+                         "content":  "Good two-stage design. That keeps the initial screen fast while reserving knowledge tests for candidates who\u0027ve cleared the cognitive bar.\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | SHL Verify Interactive â€“ Numerical Reasoning | A,S | Ability \u0026 Aptitude, Simulations | 20 minutes | French, German, Italian, Dutch _(+30 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/\u003e |\n| 2 | Financial Accounting (New) | K | Knowledge \u0026 Skills | 9 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/financial-accounting-new/\u003e |\n| 3 | Basic Statistics (New) | K | Knowledge \u0026 Skills | 10 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/basic-statistics-new/\u003e |\n| 4 | Graduate Scenarios | B | Biodata \u0026 Situational Judgment | Untimed | English International | \u003chttps://www.shl.com/products/product-catalog/view/graduate-scenarios/\u003e |\n| 5 | Occupational Personality Questionnaire OPQ32r | P | Personality \u0026 Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\u003e |\n\n_`end_of_conversation`: **true**_"
+                     }
+                 ],
+    "expected_shortlist":  [
+                               {
+                                   "name":  "Financial Accounting (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Basic Statistics (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Occupational Personality Questionnaire OPQ32r",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+                                   "test_type":  "P"
+                               },
+                               {
+                                   "name":  "Financial Accounting (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Basic Statistics (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Graduate Scenarios",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/graduate-scenarios/",
+                                   "test_type":  "B"
+                               },
+                               {
+                                   "name":  "Occupational Personality Questionnaire OPQ32r",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+                                   "test_type":  "P"
+                               },
+                               {
+                                   "name":  "Financial Accounting (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Basic Statistics (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Graduate Scenarios",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/graduate-scenarios/",
+                                   "test_type":  "B"
+                               },
+                               {
+                                   "name":  "Occupational Personality Questionnaire OPQ32r",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+                                   "test_type":  "P"
+                               }
+                           ]
+}

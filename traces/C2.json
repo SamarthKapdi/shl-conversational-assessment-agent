@@ -1,0 +1,80 @@
+﻿{
+    "messages":  [
+                     {
+                         "role":  "user",
+                         "content":  "I\u0027m hiring a senior Rust engineer for high-performance networking infrastructure. What assessments should I use?"
+                     },
+                     {
+                         "role":  "assistant",
+                         "content":  "SHL\u0027s catalog doesn\u0027t currently include a Rust-specific knowledge test. The closest fit for a senior IC is Smart Interview Live Coding â€” an adaptive live-coding interview where your panel can frame Rust-specific tasks directly. Linux Programming covers systems depth, and Networking and Implementation covers the infrastructure dimension. Want me to build a shortlist from these?\n\n_No recommendations this turn (`recommendations: null`)._\n\n_`end_of_conversation`: **false**_"
+                     },
+                     {
+                         "role":  "user",
+                         "content":  "Yes, go ahead. Should I also add a cognitive test for this level?"
+                     },
+                     {
+                         "role":  "assistant",
+                         "content":  "Yes â€” Verify G+ is appropriate for senior technical candidates, covering inductive, numerical, and deductive reasoning in a single adaptive test. Full shortlist:\n\nI\u0027m including OPQ32r by default as the personality component for a senior IC hire â€” say the word if you\u0027d rather drop it.\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | Smart Interview Live Coding | K | Knowledge \u0026 Skills | Variable | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/smart-interview-live-coding/\u003e |\n| 2 | Linux Programming (General) | K | Knowledge \u0026 Skills | 25 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/linux-programming-general/\u003e |\n| 3 | Networking and Implementation (New) | K | Knowledge \u0026 Skills | 7 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/networking-and-implementation-new/\u003e |\n| 4 | SHL Verify Interactive G+ | A | Ability \u0026 Aptitude | 36 minutes | English (USA), Chinese Traditional, Korean, Serbian _(+29 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/\u003e |\n| 5 | Occupational Personality Questionnaire OPQ32r | P | Personality \u0026 Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\u003e |\n\n_`end_of_conversation`: **false**_"
+                     },
+                     {
+                         "role":  "user",
+                         "content":  "That works. Thanks."
+                     },
+                     {
+                         "role":  "assistant",
+                         "content":  "Note there\u0027s no Rust-specific test in the catalog â€” worth revisiting if that changes.\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | Smart Interview Live Coding | K | Knowledge \u0026 Skills | Variable | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/smart-interview-live-coding/\u003e |\n| 2 | Linux Programming (General) | K | Knowledge \u0026 Skills | 25 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/linux-programming-general/\u003e |\n| 3 | Networking and Implementation (New) | K | Knowledge \u0026 Skills | 7 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/networking-and-implementation-new/\u003e |\n| 4 | SHL Verify Interactive G+ | A | Ability \u0026 Aptitude | 36 minutes | English (USA), Chinese Traditional, Korean, Serbian _(+29 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/\u003e |\n| 5 | Occupational Personality Questionnaire OPQ32r | P | Personality \u0026 Behavior | 25 minutes | English International, French (Canada), Portuguese, Chinese Simplified _(+35 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/\u003e |\n\n_`end_of_conversation`: **true**_"
+                     }
+                 ],
+    "expected_shortlist":  [
+                               {
+                                   "name":  "Smart Interview Live Coding",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/smart-interview-live-coding/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Linux Programming (General)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/linux-programming-general/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Networking and Implementation (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/networking-and-implementation-new/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "SHL Verify Interactive G+",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+                                   "test_type":  "A"
+                               },
+                               {
+                                   "name":  "Occupational Personality Questionnaire OPQ32r",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+                                   "test_type":  "P"
+                               },
+                               {
+                                   "name":  "Smart Interview Live Coding",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/smart-interview-live-coding/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Linux Programming (General)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/linux-programming-general/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Networking and Implementation (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/networking-and-implementation-new/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "SHL Verify Interactive G+",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+                                   "test_type":  "A"
+                               },
+                               {
+                                   "name":  "Occupational Personality Questionnaire OPQ32r",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+                                   "test_type":  "P"
+                               }
+                           ]
+}

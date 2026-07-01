@@ -1,0 +1,55 @@
+﻿{
+    "messages":  [
+                     {
+                         "role":  "user",
+                         "content":  "We\u0027re hiring plant operators for a chemical facility. Safety is absolute top priority â€” reliability, procedure compliance, never cutting corners. What do you recommend?"
+                     },
+                     {
+                         "role":  "assistant",
+                         "content":  "For a safety-critical frontline role where dependability and rule compliance are the primary concern, the assessment focus must be on personality predictors of safety behaviour â€” not just knowledge tests. A knowledge test tells you what someone knows about safety; a personality instrument predicts whether they\u0027ll actually follow through.\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | Dependability and Safety Instrument (DSI) | P | Personality \u0026 Behavior | 10 minutes | Portuguese (Brazil), Chinese Traditional, Danish, Dutch _(+13 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/\u003e |\n| 2 | Manufac. \u0026 Indust. - Safety \u0026 Dependability 8.0 | P | Personality \u0026 Behavior | 16 minutes | English (USA), German, Latin American Spanish, French _(+4 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/\u003e |\n| 3 | Workplace Health and Safety (New) | K | Knowledge \u0026 Skills | 9 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/\u003e |\n\n_`end_of_conversation`: **false**_"
+                     },
+                     {
+                         "role":  "user",
+                         "content":  "What\u0027s the difference between the DSI and the Safety \u0026 Dependability 8.0?"
+                     },
+                     {
+                         "role":  "assistant",
+                         "content":  "Both measure safety-relevant personality, but at different levels. The DSI is a standalone instrument measuring integrity, reliability, and safety attitudes â€” used across sectors. The Manufacturing \u0026 Industrial Safety \u0026 Dependability 8.0 is a sector-specific bundled solution with norms calibrated to manufacturing and industrial workforces. If your facility is industrial-classified, the 8.0 gives you industry norms. If you want a general standalone instrument, the DSI is the right choice.\n\n_No recommendations this turn (`recommendations: null`)._\n\n_`end_of_conversation`: **false**_"
+                     },
+                     {
+                         "role":  "user",
+                         "content":  "We\u0027re industrial. The 8.0 bundle is the right fit. Confirmed."
+                     },
+                     {
+                         "role":  "assistant",
+                         "content":  "Good choice for an industrial context. Shortlist confirmed.\n\n| # | Name | Test Type | Keys | Duration | Languages | URL |\n|---|------|-----------|------|----------|-----------|-----|\n| 1 | Manufac. \u0026 Indust. - Safety \u0026 Dependability 8.0 | P | Personality \u0026 Behavior | 16 minutes | English (USA), German, Latin American Spanish, French _(+4 more)_ | \u003chttps://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/\u003e |\n| 2 | Workplace Health and Safety (New) | K | Knowledge \u0026 Skills | 9 minutes | English (USA) | \u003chttps://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/\u003e |\n\n_`end_of_conversation`: **true**_"
+                     }
+                 ],
+    "expected_shortlist":  [
+                               {
+                                   "name":  "Dependability and Safety Instrument (DSI)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/",
+                                   "test_type":  "P"
+                               },
+                               {
+                                   "name":  "Manufac. \u0026 Indust. - Safety \u0026 Dependability 8.0",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/",
+                                   "test_type":  "P"
+                               },
+                               {
+                                   "name":  "Workplace Health and Safety (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/",
+                                   "test_type":  "K"
+                               },
+                               {
+                                   "name":  "Manufac. \u0026 Indust. - Safety \u0026 Dependability 8.0",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/",
+                                   "test_type":  "P"
+                               },
+                               {
+                                   "name":  "Workplace Health and Safety (New)",
+                                   "url":  "https://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/",
+                                   "test_type":  "K"
+                               }
+                           ]
+}

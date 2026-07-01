@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+beautifulsoup4
+requests
+langchain-community
+langchain-openai
+faiss-cpu
+openai
+python-dotenv
